@@ -1,0 +1,28 @@
+---
+title: "Clinical LLM Assistant"
+summary: "Privacy-first clinical assistant with local inference, retrieval, and structured medical notes generation."
+publishedAt: "2025-01-01"
+team:
+  - name: "Akshat Sharma"
+    linkedIn: "https://linkedin.com/in/akshat-sharma18"
+images: []
+---
+
+## Overview
+The Clinical AI Assistant is a privacy-first tool for doctors, designed to run fully offline. It uses local LLM inference with retrieval-augmented generation to provide reliable outputs without exposing sensitive medical data.
+
+## Key Features
+- Local LLM inference (quantized models for efficiency)  
+- Retrieval-augmented generation for context-aware answers  
+- SOAP note generation (structured clinical notes)  
+- Voice transcription for seamless doctor input  
+- Integration with provider dashboards (auto-tagging, appointment history context)
+
+## Technical Stack
+- **Backend**: FastAPI with streaming responses  
+- **Frontend**: React + Streamlit hybrid dashboard  
+- **Infra**: PostgreSQL + pgvector, Redis, Docker  
+- **Optimizations**: Quantization, caching, reranking  
+
+## Impact
+Enabled secure, offline deployment of AI in clinical settings, improving doctor efficiency while maintaining patient privacy.
